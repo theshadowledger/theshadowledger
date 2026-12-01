@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Qormeh Ghassemi 👋
+### Maritime Operations Specialist ➡️ Maritime Risk & Data Analyst
 
-<!--
-**theshadowledger/theshadowledger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I combine **real-world maritime supply chain experience**, **data analytics**, and **visual storytelling** to analyze global shipping flows, vessel anomalies, and trade compliance risks. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔍 Current Mission
+- **Maritime Data & Vessel Analytics:** Exploring AIS tracking patterns, ship-to-ship (STS) transfer indicators, and ownership mapping to uncover illicit shipping networks.
+- **Data-Driven Risk Screening:** Leveraging business analytics training to detect anomalies in vessel movements, port calls, and oil trade flows.
+- **Visual Intelligence:** Using my Graphic Communications background to turn complex maritime tracking data into clear, high-impact visual dashboard.
+  
+---
+
+### 🛠️ Focus & Toolkit
+`Maritime Operations` • `Trade & Sanctions Compliance` • `AIS & OSINT` • `Business & Data Analytics` • `AI workflows` • `Data Visualization`
+
+📫 **Connect:** [Instagram](https://www.instagram.com/the.shadow.ledger)
